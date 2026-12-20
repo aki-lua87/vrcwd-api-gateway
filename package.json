@@ -1,0 +1,11 @@
+{
+  "name": "vrcwd-api-gateway",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy --branch main"
+  },
+  "devDependencies": {
+    "wrangler": "^3.47.0"
+  }
+}
